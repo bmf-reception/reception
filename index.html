@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>受付</title>
+
+<!-- 検索に出さない -->
+<meta name="robots" content="noindex">
+
+<style>
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    background: #f5f6f7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    text-align: center;
+    width: 90%;
+    max-width: 600px;
+}
+
+.message {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 60px;
+}
+
+.button {
+    width: 100%;
+    padding: 40px 0;
+    font-size: 36px;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #4facfe, #007aff);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    cursor: pointer;
+    transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.button:active {
+    transform: scale(0.97);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="message">
+        ご訪問いただきありがとうございます。
+    </div>
+
+    <button class="button" onclick="callReception()">
+        受付
+    </button>
+</div>
+
+<script>
+function callReception() {
+    window.location.href = "facetime://reception2@bm-f.co.jp";
+}
+</script>
+
+</body>
+</html>
